@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>제1회 트리거스 ART 전시회</title>
+    <meta
+      name="description"
+      content="30명 이상의 작가가 참여하는 대전 디지털 아트 단체전, 제1회 트리거스 ART 전시회."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&family=Inter:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <div class="cursor-light" aria-hidden="true"></div>
+    <header class="site-header" aria-label="주요 메뉴">
+      <a class="brand" href="#top" aria-label="제1회 트리거스 ART 전시회 홈">
+        <span class="brand-mark">T</span>
+        <span>TRIGGERS ART</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#about">전시 소개</a>
+        <a href="#artist">작가 참가</a>
+        <a href="#visit">관람 신청</a>
+        <a href="#info">전시 정보</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-media" aria-hidden="true"></div>
+        <canvas id="hero-canvas" aria-hidden="true"></canvas>
+        <canvas id="three-canvas" aria-hidden="true"></canvas>
+        <div class="floating-gallery" aria-hidden="true">
+          <span class="floating-frame frame-one"></span>
+          <span class="floating-frame frame-two"></span>
+          <span class="floating-frame frame-three"></span>
+        </div>
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Digital Art Group Exhibition</p>
+          <h1 id="hero-title">제1회 트리거스 ART 전시회</h1>
+          <p class="hero-copy">보이지 않던 감각이 이미지가 되는 순간</p>
+          <dl class="hero-meta tilt-surface" aria-label="전시 요약 정보">
+            <div>
+              <dt>기간</dt>
+              <dd>2026.05.30 - 06.05</dd>
+            </div>
+            <div>
+              <dt>장소</dt>
+              <dd>대전 아르테미 갤러리</dd>
+            </div>
+            <div>
+              <dt>형태</dt>
+              <dd>30명 이상 참여 단체전</dd>
+            </div>
+          </dl>
+          <div class="hero-actions">
+            <a
+              class="button primary"
+              href="https://forms.gle/XT9k76G4nESxZmsr9"
+              target="_blank"
+              rel="noreferrer"
+            >작가 참가 신청</a>
+            <!-- TODO: 실제 전시 관람 신청 구글폼 URL로 교체 -->
+            <a class="button secondary" href="#" data-pending-link>전시 관람 신청</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro-band" id="about" aria-labelledby="about-title">
+        <div class="section-inner intro-grid">
+          <div>
+            <p class="section-kicker">About Exhibition</p>
+            <h2 id="about-title">서른 개 이상의 시선이 한 공간에 모입니다.</h2>
+          </div>
+          <div class="intro-text">
+            <p>
+              제1회 트리거스 ART 전시회는 30명 이상의 작가가 참여하는
+              디지털 아트 단체전입니다. 작가마다 하나의 작품을 통해 자신만의
+              시선과 감각을 선보이며, 관람자는 서로 다른 이미지들이 한 공간에서
+              만들어내는 낯선 리듬과 풍경을 마주하게 됩니다.
+            </p>
+            <p>
+              이번 전시는 하나의 이미지가 단순한 화면을 넘어 감각의 공간으로
+              확장되는 순간을 탐구합니다.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="theme-section" aria-labelledby="theme-title">
+        <div class="section-inner">
+          <p class="section-kicker">Exhibition Theme</p>
+          <h2 id="theme-title">BEYOND THE FRAME</h2>
+          <p class="theme-copy">
+            감각의 경계를 넘어서. 30명 이상의 작가가 각자의 방식으로 해석한
+            빛, 색, 형태, 질감은 대전 아르테미 갤러리 안에서 하나의 흐름으로
+            연결됩니다.
+          </p>
+          <div class="theme-tiles" aria-label="전시 키워드">
+            <span>Visible Sense</span>
+            <span>Digital Aura</span>
+            <span>After Image</span>
+            <span>New Scene</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="participation" id="artist" aria-labelledby="artist-title">
+        <div class="section-inner split-layout">
+          <div class="section-copy">
+            <p class="section-kicker">Artist Participation</p>
+            <h2 id="artist-title">작가 1인당 1작품으로 완성되는 단체전</h2>
+            <p>
+              다양한 작가의 시선을 한 공간에 모으는 전시입니다. 참여 작가는
+              1인당 1작품을 제출하며, 최종 전시 작품 수는 참가 인원에 따라
+              확정됩니다.
+            </p>
+            <a
+              class="button primary"
+              href="https://forms.gle/XT9k76G4nESxZmsr9"
+              target="_blank"
+              rel="noreferrer"
+            >전시 작가로 참가 신청하기</a>
+          </div>
+          <div class="detail-list" aria-label="작가 참가 안내">
+            <div class="detail-item tilt-surface">
+              <span>모집 대상</span>
+              <strong>디지털 아트 작품 전시에 참여하고 싶은 작가</strong>
+            </div>
+            <div class="detail-item tilt-surface">
+              <span>참여 규모</span>
+              <strong>30명 이상 단체전</strong>
+            </div>
+            <div class="detail-item tilt-surface">
+              <span>제출 작품</span>
+              <strong>1인당 1작품</strong>
+            </div>
+            <div class="detail-item tilt-surface">
+              <span>접수 방식</span>
+              <strong>구글폼 접수</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery-section" aria-labelledby="gallery-title">
+        <div class="section-inner">
+          <div class="section-heading">
+            <p class="section-kicker">Artwork Highlight</p>
+            <h2 id="gallery-title">서로 다른 감각이 만드는 장면들</h2>
+          </div>
+          <div class="art-grid">
+            <article class="art-card art-card-one tilt-surface">
+              <div class="art-visual" aria-hidden="true"></div>
+              <p>Lightscape</p>
+              <h3>빛의 결을 따라 드러나는 풍경</h3>
+            </article>
+            <article class="art-card art-card-two tilt-surface">
+              <div class="art-visual" aria-hidden="true"></div>
+              <p>After Nature</p>
+              <h3>기억 속에서 다시 배열되는 자연</h3>
+            </article>
+            <article class="art-card art-card-three tilt-surface">
+              <div class="art-visual" aria-hidden="true"></div>
+              <p>Silent Motion</p>
+              <h3>정지된 화면 안의 조용한 움직임</h3>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="experience-section" aria-labelledby="experience-title">
+        <div class="section-inner">
+          <p class="section-kicker">Viewing Experience</p>
+          <h2 id="experience-title">작품 사이를 거닐며 마주하는 감각의 흐름</h2>
+          <div class="experience-grid">
+            <div class="tilt-surface">
+              <span>01</span>
+              <p>30명 이상 작가의 서로 다른 시선을 한 자리에서 감상</p>
+            </div>
+            <div class="tilt-surface">
+              <span>02</span>
+              <p>빛과 색으로 구성된 몰입형 이미지 경험</p>
+            </div>
+            <div class="tilt-surface">
+              <span>03</span>
+              <p>사진과 영상으로 기록하고 싶은 시각적 장면들</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="visit-section" id="visit" aria-labelledby="visit-title">
+        <div class="section-inner split-layout">
+          <div class="section-copy">
+            <p class="section-kicker">Visitor Registration</p>
+            <h2 id="visit-title">대전 아르테미 갤러리에서 직접 만나보세요.</h2>
+            <p>
+              전시 관람은 별도 구글폼을 통해 신청할 수 있습니다. 2026년 5월
+              30일부터 6월 5일까지, 다양한 디지털 아트 작품을 한 공간에서
+              감상하세요.
+            </p>
+            <a class="button secondary light" href="#" data-pending-link>전시 관람 신청하기</a>
+          </div>
+          <div class="visit-panel tilt-surface">
+            <p>TRIGGERS ART EXHIBITION</p>
+            <strong>2026.05.30 - 06.05</strong>
+            <span>대전 아르테미 갤러리</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="info-section" id="info" aria-labelledby="info-title">
+        <div class="section-inner">
+          <div class="section-heading">
+            <p class="section-kicker">Information</p>
+            <h2 id="info-title">전시 정보</h2>
+          </div>
+          <div class="info-grid">
+            <div class="tilt-surface">
+              <span>전시명</span>
+              <strong>제1회 트리거스 ART 전시회</strong>
+            </div>
+            <div class="tilt-surface">
+              <span>전시 형태</span>
+              <strong>30명 이상 참여 단체전</strong>
+            </div>
+            <div class="tilt-surface">
+              <span>작품 구성</span>
+              <strong>참여 작가 1인당 1작품</strong>
+            </div>
+            <div class="tilt-surface">
+              <span>전시 기간</span>
+              <strong>2026년 5월 30일 - 6월 5일</strong>
+            </div>
+            <div class="tilt-surface">
+              <span>장소</span>
+              <strong>대전 아르테미 갤러리</strong>
+            </div>
+            <div class="tilt-surface">
+              <span>주최</span>
+              <strong>트리거스</strong>
+            </div>
+            <div class="tilt-surface">
+              <span>작가 신청</span>
+              <strong>구글폼 접수</strong>
+            </div>
+            <div class="tilt-surface">
+              <span>관람 신청</span>
+              <strong>별도 구글폼 접수</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="final-cta" aria-labelledby="cta-title">
+        <div class="section-inner">
+          <p class="section-kicker">Join the Exhibition</p>
+          <h2 id="cta-title">낯선 이미지가 새로운 감각이 되는 순간을 직접 만나보세요.</h2>
+          <div class="final-actions">
+            <a
+              class="button primary"
+              href="https://forms.gle/XT9k76G4nESxZmsr9"
+              target="_blank"
+              rel="noreferrer"
+            >전시 작가로 참가 신청하기</a>
+            <a class="button secondary" href="#" data-pending-link>전시 관람 신청하기</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>제1회 트리거스 ART 전시회</p>
+      <span>TRIGGERS ART · Daejeon Artemi Gallery</span>
+    </footer>
+
+    <div class="toast" role="status" aria-live="polite"></div>
+    <script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

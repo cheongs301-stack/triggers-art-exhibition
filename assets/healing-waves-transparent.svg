@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <title>Healing Waves Transparent Logo</title>
+  <g transform="translate(800 330)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M -88 -135 C -240 -40 -205 178 15 158 C 96 151 153 111 190 62"
+      stroke="#ebe2cc" stroke-width="16"/>
+    <path d="M -45 -178 A 57 57 0 1 0 43 -108 A 72 72 0 1 1 -45 -178"
+      fill="#e2ac59" stroke="none"/>
+    <text x="0" y="36"
+      text-anchor="middle"
+      dominant-baseline="middle"
+      font-family="Nirmala UI, Mangal, Segoe UI Symbol, serif"
+      font-size="174"
+      font-weight="400"
+      fill="#ebe2cc"
+      stroke="none">&#2384;</text>
+    <path d="M -176 205 C -88 190 88 190 176 205" stroke="#cdc4b0" stroke-width="5"/>
+    <path d="M -118 230 C -55 221 55 221 118 230" stroke="#cdc4b0" stroke-width="4"/>
+    <path d="M -62 253 C -28 248 28 248 62 253" stroke="#cdc4b0" stroke-width="3"/>
+  </g>
+  <text x="800" y="665"
+    text-anchor="middle"
+    font-family="Georgia, Cormorant Garamond, Times New Roman, serif"
+    font-size="68"
+    font-weight="400"
+    letter-spacing="2"
+    fill="#c2b59e">Healing Waves</text>
+</svg>
